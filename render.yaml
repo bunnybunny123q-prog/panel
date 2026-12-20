@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: panel-gangu
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: GANG_NAME
+        value: Syndykat
+      - key: MARSZALEK_CODE
+        sync: false
+      - key: MARIAN_CODE
+        sync: false
